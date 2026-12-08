@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.fuse\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:07+0000\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-fuse/it_it/>\n"
 "Language: it_it\n"
@@ -63,63 +63,63 @@ msgstr "Tempo di rilascio del tasto (ms)"
 
 msgctxt "#30010"
 msgid "Joypad Left mapping"
-msgstr "Mappatura Joypad Sinistra"
+msgstr "Mappatura joypad sinistra"
 
 msgctxt "#30011"
 msgid "Joypad Right mapping"
-msgstr "Mappatura Joypad Destra"
+msgstr "Mappatura joypad destra"
 
 msgctxt "#30012"
 msgid "Joypad Up mapping"
-msgstr "Mappatura Joypad Su"
+msgstr "Mappatura joypad su"
 
 msgctxt "#30013"
 msgid "Joypad Down mapping"
-msgstr "Mappatura Joypad Giù"
+msgstr "Mappatura joypad giù"
 
 msgctxt "#30014"
 msgid "Joypad Start mapping"
-msgstr "Mappatura pulsante Start del Joypad"
+msgstr "Mappatura pulsante Start del joypad"
 
 msgctxt "#30015"
 msgid "Joypad A button mapping"
-msgstr "Mappatura pulsante A del Joypad"
+msgstr "Mappatura pulsante A del joypad"
 
 msgctxt "#30016"
 msgid "Joypad B button mapping"
-msgstr "Mappatura pulsante B del Joypad"
+msgstr "Mappatura pulsante B del joypad"
 
 msgctxt "#30017"
 msgid "Joypad X button mapping"
-msgstr "Mappatura pulsante X del Joypad"
+msgstr "Mappatura pulsante X del joypad"
 
 msgctxt "#30018"
 msgid "Joypad Y button mapping"
-msgstr "Mappatura pulsante Y del Joypad"
+msgstr "Mappatura pulsante Y del joypad"
 
 msgctxt "#30019"
 msgid "Joypad L button mapping"
-msgstr "Mappatura pulsante L del Joypad"
+msgstr "Mappatura pulsante L del joypad"
 
 msgctxt "#30020"
 msgid "Joypad R button mapping"
-msgstr "Mappatura pulsante R del Joypad"
+msgstr "Mappatura pulsante R del joypad"
 
 msgctxt "#30021"
 msgid "Joypad L2 button mapping"
-msgstr "Mappatura pulsante L2 del Joypad"
+msgstr "Mappatura pulsante L2 del joypad"
 
 msgctxt "#30022"
 msgid "Joypad R2 button mapping"
-msgstr "Mappatura pulsante R2 del Joypad"
+msgstr "Mappatura pulsante R2 del joypad"
 
 msgctxt "#30023"
 msgid "Joypad L3 button mapping"
-msgstr "Mappatura pulsante L3 del Joypad"
+msgstr "Mappatura pulsante L3 del joypad"
 
 msgctxt "#30024"
 msgid "Joypad R3 button mapping"
-msgstr "Mappatura pulsante R3 del Joypad"
+msgstr "Mappatura pulsante R3 del joypad"
 
 msgctxt "#30025"
 msgid "Emulation speed percentage (needs content load)"
@@ -131,7 +131,7 @@ msgstr "Tavolozza colori"
 
 msgctxt "#30028"
 msgid "Use Auto Size for Savestates. For Netplay 'Off' is recommended"
-msgstr "Usa dimensione automatica per i salvataggi. Consigliato \"Disattivato\" per il Netplay"
+msgstr "Usa dimensione automatica per i salvataggi. Consigliato \"Disattivato\" per il netplay"
 
 msgctxt "#30029"
 msgid "TurboSound (2x AY-8910)"
@@ -179,47 +179,47 @@ msgstr "Modello di selezione automatica per contenuti da 128 KB (richiede il car
 
 msgctxt "#30040"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30041"
 msgid "Load 128K-only releases on a Spectrum 128K even when Model is set to a 48K machine. A tape is treated as 128K-only when it says so itself (a 'stop the tape if in 48K mode' block, or hardware information ruling out a 48K) or when its filename tags it as the 128K release. Leave this disabled to have Model always honoured exactly as set; the core still says so on screen when content looks like it needs a 128K."
-msgstr ""
+msgstr "Carica le release solo 128K su uno Spectrum 128K anche quando il modello è impostato su una macchina 48K. Un nastro è considerato solo 128K quando lo dichiara da sé (un blocco 'ferma il nastro se in modalità 48K', o informazioni hardware che escludono un 48K) oppure quando il nome del file lo etichetta come release 128K. Lasciala disabilitata per far rispettare sempre esattamente il modello impostato; il core segnala comunque a schermo quando un contenuto sembra richiedere un 128K."
 
 msgctxt "#30042"
 msgid "Emulate an Issue 2 Spectrum, which returns a different value for the unused bits of the keyboard port. A handful of 48K titles (Rasputin and others) only respond to the keyboard on an Issue 2 machine. No effect on 128K and later models."
-msgstr ""
+msgstr "Emula uno Spectrum Issue 2, che restituisce un valore diverso per i bit inutilizzati della porta della tastiera. Una manciata di titoli 48K (Rasputin e altri) risponde alla tastiera solo su una macchina Issue 2. Nessun effetto sui modelli 128K e successivi."
 
 msgctxt "#30043"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30044"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30045"
 msgid "Emulate the Fuller Box AY-3-8912 audio interface (ports 0x3f/0x5f) and its joystick port. Leave disabled for plain 48K titles: some of them poke those ports and will play AY music that no unexpanded Spectrum could produce. Selecting the Fuller joystick on a controller port enables the box regardless of this setting. Changing this resets the machine."
-msgstr ""
+msgstr "Emula l'interfaccia audio Fuller Box AY-3-8912 (porte 0x3f/0x5f) e la sua porta joystick. Lasciala disabilitata per i semplici titoli 48K: alcuni di essi scrivono su quelle porte e riprodurrebbero musica AY che nessuno Spectrum non espanso potrebbe produrre. Selezionando il joystick Fuller su una porta del controller si abilita il box a prescindere da questa impostazione. La modifica reimposta la macchina."
 
 msgctxt "#30046"
 msgid "Emulate the Currah uSpeech allophone speech synthesiser. Requires two ROM images the core cannot distribute, 'uspeech.rom' and 'sp0256-al2.bin', placed in the frontend's system directory; without them the option has no effect. Changing this resets the machine."
-msgstr ""
+msgstr "Emula il sintetizzatore vocale a allofoni Currah uSpeech. Richiede due immagini ROM che il core non può distribuire, 'uSpeech.rom' e 'sp0256-al2.bin', collocate nella cartella di sistema del frontend; senza di esse l'opzione non ha effetto. La modifica reimposta la macchina."
 
 msgctxt "#30047"
 msgid "Emulate the Melodik AY-3-8912 audio interface, which decodes the 128K AY ports (0xfffd/0xbffd) on a 48K machine. Changing this resets the machine."
-msgstr ""
+msgstr "Emula l'interfaccia audio Melodik AY-3-8912, che decodifica le porte AY del 128K (0xfffd/0xbffd) su una macchina 48K. La modifica reimposta la macchina."
 
 msgctxt "#30048"
 msgid "Relative volume of the AY-3-8912 chip, so AY music can be turned down without losing beeper effects (or the other way round)."
-msgstr ""
+msgstr "Volume relativo del chip AY-3-8912, così da poter abbassare la musica AY senza perdere gli effetti del beeper (o viceversa)."
 
 msgctxt "#30049"
 msgid "Relative volume of the ULA beeper."
-msgstr ""
+msgstr "Volume relativo del beeper ULA."
 
 msgctxt "#30050"
 msgid "Input"
-msgstr ""
+msgstr "Input"
 
 msgctxt "#30051"
 msgid "Advanced"
@@ -227,27 +227,27 @@ msgstr "Avanzato"
 
 msgctxt "#30052"
 msgid "full"
-msgstr ""
+msgstr "completo"
 
 msgctxt "#30053"
 msgid "medium"
-msgstr ""
+msgstr "medium"
 
 msgctxt "#30054"
 msgid "small"
-msgstr ""
+msgstr "piccolo"
 
 msgctxt "#30055"
 msgid "minimum"
-msgstr ""
+msgstr "minimo"
 
 msgctxt "#30056"
 msgid "acb"
-msgstr ""
+msgstr "acb"
 
 msgctxt "#30057"
 msgid "abc"
-msgstr ""
+msgstr "abc"
 
 #~ msgctxt "#30027"
 #~ msgid "Display joystick type and emulation speed at startup"

@@ -1,1 +1,1 @@
-fuse https://github.com/libretro/fuse-libretro/archive/e997e2bc32c888348f862f69f2c53babfedf7791.tar.gz
+fuse https://github.com/libretro/fuse-libretro/archive/17dc5532aa29448a764a922a1b99f57d5e308dde.tar.gz

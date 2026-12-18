@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.fuse\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 12:26+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-fuse/es_es/>\n"
 "Language: es_es\n"
@@ -47,7 +47,7 @@ msgstr "Sonido al Cargar Cinta"
 
 msgctxt "#30006"
 msgid "Speaker Type"
-msgstr "Tipo Altavoz"
+msgstr "Tipo de Altavoz"
 
 msgctxt "#30007"
 msgid "AY Stereo Separation"
@@ -79,7 +79,7 @@ msgstr "Mapeo Joypad Abajo"
 
 msgctxt "#30014"
 msgid "Joypad Start mapping"
-msgstr "Inicio Mapeo Joypad"
+msgstr "Mapeo Joypad Start"
 
 msgctxt "#30015"
 msgid "Joypad A button mapping"
@@ -131,7 +131,7 @@ msgstr "Paleta de Color"
 
 msgctxt "#30028"
 msgid "Use Auto Size for Savestates. For Netplay 'Off' is recommended"
-msgstr "Usar Tamaño Automático para los Guardados. Para Juego en red se recomienda apagarlo"
+msgstr "Usar Tamaño Automático para los Estados de Guardado. Para Netplay se recomienda 'Apagado'"
 
 msgctxt "#30029"
 msgid "TurboSound (2x AY-8910)"
@@ -139,11 +139,11 @@ msgstr "TurboSound (2x AY-8910)"
 
 msgctxt "#30030"
 msgid "Issue 2 Keyboard"
-msgstr "Problema 2 Teclado"
+msgstr "Teclado Issue 2"
 
 msgctxt "#30031"
 msgid "Fuller Box"
-msgstr "Caja Fuller"
+msgstr "Fuller Box"
 
 msgctxt "#30032"
 msgid "Melodik"
@@ -171,7 +171,7 @@ msgstr "Mostrar velocidad de emulación al empezar"
 
 msgctxt "#30038"
 msgid "Kempston Mouse Swap Buttons"
-msgstr "Cambiar Botones Ratón Kempston"
+msgstr "Intercambiar Botones del Ratón Kempston"
 
 msgctxt "#30039"
 msgid "Auto-select Model for 128K content (needs content load)"
@@ -179,47 +179,47 @@ msgstr "Elegir Modelo automáticamente para contenido de 128K (necesita cargar c
 
 msgctxt "#30040"
 msgid "System"
-msgstr ""
+msgstr "Sistema"
 
 msgctxt "#30041"
 msgid "Load 128K-only releases on a Spectrum 128K even when Model is set to a 48K machine. A tape is treated as 128K-only when it says so itself (a 'stop the tape if in 48K mode' block, or hardware information ruling out a 48K) or when its filename tags it as the 128K release. Leave this disabled to have Model always honoured exactly as set; the core still says so on screen when content looks like it needs a 128K."
-msgstr ""
+msgstr "Carga las versiones exclusivas de 128K en un Spectrum 128K aunque Modelo esté configurado como una máquina de 48K. Una cinta se considera exclusiva de 128K cuando lo indica ella misma (un bloque 'stop the tape if in 48K mode' o información de hardware que descarta un 48K) o cuando su nombre de archivo la identifica como la versión de 128K. Dejarlo desactivado para que Modelo se respete siempre exactamente como está configurado; el núcleo sigue avisando en pantalla cuando el contenido parece necesitar un 128K."
 
 msgctxt "#30042"
 msgid "Emulate an Issue 2 Spectrum, which returns a different value for the unused bits of the keyboard port. A handful of 48K titles (Rasputin and others) only respond to the keyboard on an Issue 2 machine. No effect on 128K and later models."
-msgstr ""
+msgstr "Emula un Spectrum Issue 2, que devuelve un valor distinto para los bits no usados del puerto del teclado. Algunos títulos de 48K (Rasputin y otros) solo responden al teclado en una máquina Issue 2. Sin efecto en el 128K y los modelos posteriores."
 
 msgctxt "#30043"
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 msgctxt "#30044"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30045"
 msgid "Emulate the Fuller Box AY-3-8912 audio interface (ports 0x3f/0x5f) and its joystick port. Leave disabled for plain 48K titles: some of them poke those ports and will play AY music that no unexpanded Spectrum could produce. Selecting the Fuller joystick on a controller port enables the box regardless of this setting. Changing this resets the machine."
-msgstr ""
+msgstr "Emula la interfaz de audio AY-3-8912 Fuller Box (puertos 0x3f/0x5f) y su puerto de joystick. Dejarlo desactivado para los títulos normales de 48K: algunos escriben en esos puertos y reproducen música AY que ningún Spectrum sin ampliar podría producir. Seleccionar el joystick Fuller en un puerto de mando activa la interfaz independientemente de este ajuste. Cambiar este ajuste reinicia la máquina."
 
 msgctxt "#30046"
 msgid "Emulate the Currah uSpeech allophone speech synthesiser. Requires two ROM images the core cannot distribute, 'uspeech.rom' and 'sp0256-al2.bin', placed in the frontend's system directory; without them the option has no effect. Changing this resets the machine."
-msgstr ""
+msgstr "Emula el sintetizador de voz por alófonos Currah uSpeech. Requiere dos imágenes ROM que el núcleo no puede distribuir, 'uspeech.rom' y 'sp0256-al2.bin', en el directorio system del frontend; sin ellas, la opción no tiene efecto. Cambiar este ajuste reinicia la máquina."
 
 msgctxt "#30047"
 msgid "Emulate the Melodik AY-3-8912 audio interface, which decodes the 128K AY ports (0xfffd/0xbffd) on a 48K machine. Changing this resets the machine."
-msgstr ""
+msgstr "Emula la interfaz de audio AY-3-8912 Melodik, que decodifica los puertos AY del 128K (0xfffd/0xbffd) en una máquina de 48K. Cambiar este ajuste reinicia la máquina."
 
 msgctxt "#30048"
 msgid "Relative volume of the AY-3-8912 chip, so AY music can be turned down without losing beeper effects (or the other way round)."
-msgstr ""
+msgstr "Volumen relativo del chip AY-3-8912, para poder bajar la música AY sin perder los efectos del beeper (o al revés)."
 
 msgctxt "#30049"
 msgid "Relative volume of the ULA beeper."
-msgstr ""
+msgstr "Volumen relativo del beeper de la ULA."
 
 msgctxt "#30050"
 msgid "Input"
-msgstr ""
+msgstr "Entrada"
 
 msgctxt "#30051"
 msgid "Advanced"
@@ -227,27 +227,27 @@ msgstr "Avanzado"
 
 msgctxt "#30052"
 msgid "full"
-msgstr ""
+msgstr "completo"
 
 msgctxt "#30053"
 msgid "medium"
-msgstr ""
+msgstr "medio"
 
 msgctxt "#30054"
 msgid "small"
-msgstr ""
+msgstr "pequeño"
 
 msgctxt "#30055"
 msgid "minimum"
-msgstr ""
+msgstr "mínimo"
 
 msgctxt "#30056"
 msgid "acb"
-msgstr ""
+msgstr "acb"
 
 msgctxt "#30057"
 msgid "abc"
-msgstr ""
+msgstr "abc"
 
 #~ msgctxt "#30027"
 #~ msgid "Display joystick type and emulation speed at startup"
